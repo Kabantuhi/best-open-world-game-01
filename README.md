@@ -1,8 +1,8 @@
 # LANGIT MERAH — Atlas of the Red Meridian
 
-[![make.fun](https://make.fun/badge/best-open-world-game-20261224-0000.svg)](https://make.fun/bounty/best-open-world-game-20261224-0000)
-[![license](https://img.shields.io/badge/license-MIT-red.svg)](LICENSE)
-[![offline](https://img.shields.io/badge/runs-offline%20in%20browser-darkred.svg)](#play)
+[![make.fun · best-open-world-game-20261224-0000](https://make.fun/badge/best-open-world-game-20261224-0000.svg)](https://make.fun/bounty/best-open-world-game-20261224-0000?utm_source=github&utm_medium=readme&utm_campaign=best-open-world-game-20261224-0000)
+[![rank](https://make.fun/badge/best-open-world-game-20261224-0000/Kabantuhi/best-open-world-game-01/rank.svg)](https://make.fun/bounty/best-open-world-game-20261224-0000/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-open-world-game-20261224-0000)
+[![reward](https://make.fun/badge/best-open-world-game-20261224-0000/Kabantuhi/best-open-world-game-01/reward.svg)](https://make.fun/bounty/best-open-world-game-20261224-0000?utm_source=github&utm_medium=readme&utm_campaign=best-open-world-game-20261224-0000)
 
 An original open-world game that runs offline in a desktop browser from
 static files. You carry the dawn: drag the glowing **Red Meridian** east
